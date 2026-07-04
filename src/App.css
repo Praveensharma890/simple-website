@@ -1,0 +1,91 @@
+*{
+  padding : 0;
+  margin : 0;
+  box-sizing : border-box;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+.head_container{
+  width : 100%;
+  display : flex;
+  justify-content : space-between;
+  align-items : center;
+  background-color : rgb(102, 21, 21);
+  color : white;
+  padding : 1rem 2rem;
+  flex-wrap : wrap;
+}
+.head_container h1{
+  text-align : center;
+  word-break : break-all;
+}
+.nav_cont{
+  display : flex;
+  justify-content : center;
+  align-items : center;
+  list-style : none;
+  gap : 1rem;
+  flex-wrap : wrap;
+}
+.nav_cont li a{
+  text-decoration : none;
+  color :gainsboro;
+  font-size : clamp(1rem,5vw,1.3rem);
+  transition : 0.3s ease;
+  text-wrap : wrap;
+}
+.nav_cont li a:hover{
+  color :#d9691a;
+}
+@media (max-width : 720px){
+  .head_container{
+    flex-direction : column;
+    gap : 1.2rem; 
+    /* justify-content : center; */
+  
+  }
+}
+
+.main_container{
+  width : 100%;
+  min-height : 80vh;
+  padding : 25px;
+  text-align : center;
+  display : flex;
+  flex-direction : column;
+  justify-content : center;
+  align-items : center;
+  gap : 0.5rem;
+  background-color : rgb(193, 162, 162);
+}
+.wlc_msg{
+  font-size : clamp(1.5rem,7vw,3.5rem);
+  margin-bottom : 2rem;
+  text-shadow : 1px 1px 2px rgb(84, 83, 83);
+}
+.home_para{
+  font-size : clamp(1rem,4vw,1.5rem);
+  margin-bottom : 10px;
+}
+.button_box{
+   display : flex;
+   gap : 1rem;
+}
+.button_box button{
+  padding : .8rem 1.5rem;
+  border-radius : 20px;
+  border : none;
+  font-size : clamp(1rem,5vw,1.2rem);
+  font-weight : 600;
+  transition : 0.3s ease;
+}
+.button_box button:hover{
+  background-color:#d9691a;
+}
+.foot_container{
+  text-align : center;
+  padding : 1rem;
+  background-color :rgb(102, 21, 21);
+  color : white;
+}
